@@ -1,5 +1,5 @@
 context:
-  version: "1.8.0"
+  version: "2.0.0"
 
 package:
   name: ktlint
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/pinterest/ktlint/archive/${{ version }}.tar.gz
-  sha256: c7db09e443efbe836f5a0efb8ce33c3100fb450ca1bafa2e9bcd89d8d25e0290
+  sha256: 97b3801e6a638016e5e9fc48193bff3e943096b912fef53c6c0cc5408b94204e
 
 build:
   number: 0
